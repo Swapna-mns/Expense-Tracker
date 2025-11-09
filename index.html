@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Money Tracker Web App</title>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1><i class="fa-solid fa-wallet"></i> Money Tracker</h1>
+
+    <div class="input-section">
+      <label for="category-select"><i class="fa-solid fa-list"></i> Category:</label>
+      <select id="category-select">
+        <option value="">Select</option>
+        <option value="College Fee">College Fee</option>
+        <option value="Rent">Rent</option>
+        <option value="Transport">Transport</option>
+        <option value="Food">Food</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Bills">Bills</option>
+        <option value="Health">Health</option>
+        <option value="Savings">Savings</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="amount-input"><i class="fa-solid fa-indian-rupee-sign"></i> Amount:</label>
+      <input type="number" id="amount-input" placeholder="Enter amount">
+
+      <label for="date-input"><i class="fa-solid fa-calendar-days"></i> Date:</label>
+      <input type="date" id="date-input">
+
+      <button id="add-btn"><i class="fa-solid fa-plus"></i> Add</button>
+    </div>
+
+    <div class="expense-list">
+      <h2><i class="fa-solid fa-receipt"></i> Expense List</h2>
+      <table>
+        <thead>
+          <tr>
+            <th><i class="fa-solid fa-tags"></i> Category</th>
+            <th><i class="fa-solid fa-money-bill-wave"></i> Amount</th>
+            <th><i class="fa-solid fa-calendar-day"></i> Date</th>
+            <th><i class="fa-solid fa-trash"></i> Delete</th>
+          </tr>
+        </thead>
+        <tbody id="expense-table-body"></tbody>
+        <tfoot>
+          <tr>
+            <td><strong>Total:</strong></td>
+            <td id="total-amount">0</td>
+            <td></td>
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
